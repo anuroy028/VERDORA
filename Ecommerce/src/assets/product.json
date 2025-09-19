@@ -1,0 +1,103 @@
+
+{
+    "products":[
+  {
+    "id": 1,
+    "title": "Aloe Vera Plant",
+    "description": "Low maintenance indoor plant with air-purifying qualities.",
+    "rating": 4.7,
+    "price": 299,
+    "image": "https://m.media-amazon.com/images/I/71vDeWZkH8L._UF350,350_QL80_.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Snake Plant",
+    "description": "Perfect bedroom plant that improves indoor air quality.",
+    "rating": 4.6,
+    "price": 349,
+    "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/plant-sapling/d/q/t/no-annual-yes-snake-plant-1-pot-farmplants-original-imag9gayaza82gxg.jpeg?q=90&crop=false"
+  },
+  {
+    "id": 3,
+    "title": "Peace Lily",
+    "description": "Beautiful flowering plant that thrives indoors.",
+    "rating": 4.8,
+    "price": 499,
+    "image": "https://plantsguru.com/cdn/shop/files/plantsguru-lilies-spathiphyllum_0e65077a-e9bb-4eb2-b265-029d29ca6a7d.jpg?v=1735617489"
+  },
+  {
+    "id": 4,
+    "title": "Areca Palm",
+    "description": "Elegant palm that adds a tropical vibe to your home.",
+    "rating": 4.5,
+    "price": 799,
+    "image": "https://theaffordableorganicstore.com/cdn/shop/files/Areca-Palm_2.webp?v=1744629338"
+  },
+  {
+    "id": 5,
+    "title": "Bonsai Tree",
+    "description": "Miniature tree that brings peace and calm to any space.",
+    "rating": 4.9,
+    "price": 1299,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7RP0gEeaeoTJyNQUy1sA8KoTFPIQ73HCRoA&s"
+  },
+  {
+    "id": 6,
+    "title": "Jade Plant",
+    "description": "Lucky plant often considered a symbol of prosperity.",
+    "rating": 4.6,
+    "price": 399,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQljCcC5R2eFToNEIA-nBD_7V5QyEaXU2SR9w&s"
+  },
+  {
+    "id": 7,
+    "title": "Money Plant",
+    "description": "Popular indoor creeper plant that brings good luck.",
+    "rating": 4.7,
+    "price": 299,
+    "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/plant-sapling/v/h/a/perennial-yes-no-money-plant-sn11m1a-1-pot-sayantika-nursery-original-imagc8zhybfmbz2g.jpeg?q=90&crop=false"
+  },
+  {
+    "id": 8,
+    "title": "Cactus Mix",
+    "description": "A set of three cute low-maintenance cactus plants.",
+    "rating": 4.5,
+    "price": 499,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpGYMKt_CSQKhseQqjzYRmOk_ebN23_d__og&s"
+  },
+  {
+    "id": 9,
+    "title": "Fern Plant",
+    "description": "Lush green fern plant perfect for living rooms.",
+    "rating": 4.4,
+    "price": 350,
+    "image": "https://plantsguru.com/cdn/shop/files/pg-tree-fern.jpg?v=1735617402"
+  },
+  {
+    "id": 10,
+    "title": "Succulent Pack",
+    "description": "Set of 4 small succulents for desks and shelves.",
+    "rating": 4.8,
+    "price": 599,
+    "image": "https://5.imimg.com/data5/ECOM/Default/2023/3/FS/QS/ML/5443582/whatsappimage2023-02-02at2-15-34pm-1-500x500.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Tulsi Plant",
+    "description": "Holy basil plant with medicinal properties.",
+    "rating": 4.9,
+    "price": 199,
+    "image": "https://beejwala.com/cdn/shop/products/tulsi-plant.jpg?v=1677672968"
+  },
+  {
+    "id": 12,
+    "title": "Lavender Plant",
+    "description": "Fragrant flowering plant that reduces stress.",
+    "rating": 4.6,
+    "price": 699,
+    "image": "https://simplegardenlife.com/wp-content/uploads/2023/02/lavender-potted.jpg.webp"
+  }
+]
+
+}
+

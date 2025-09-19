@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="leafGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8ACF9C"/>
+      <stop offset="100%" stop-color="#0B5D3C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background (transparent) -->
+  <rect width="1200" height="300" fill="none"/>
+
+  <!-- Leaf emblem -->
+  <g transform="translate(60,60)">
+    <circle cx="90" cy="90" r="90" fill="none" stroke="#0B5D3C" stroke-width="6"/>
+    <!-- Stylized leaf -->
+    <path d="M90 40
+             C 115 60, 130 90, 130 120
+             C 100 120, 70 110, 55 95
+             C 65 75, 78 55, 90 40 Z" fill="url(#leafGrad)"/>
+    <!-- Leaf vein -->
+    <path d="M90 48 C 102 68, 110 90, 112 118" fill="none" stroke="#0B5D3C" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g fill="#0B5D3C" font-family="Georgia, 'Times New Roman', serif" font-weight="700">
+    <text x="240" y="175" font-size="148" letter-spacing="6">VERDORA</text>
+  </g>
+</svg>
